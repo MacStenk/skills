@@ -60,6 +60,20 @@ Schlusszeile nach, bei Fakten-Posts auch, ob eine Quelle mit Jahr genannt ist. D
 ein zweiter Agent, der den Text nicht geschrieben hat, jede Aussage gegen deine Datei.
 Braucht nur `python3`, kein Konto.
 
+### dialog-eingang
+
+Einen eigenen mehrstufigen Dialog-, Feedback- und Abstimmungseingang statt eines
+klassischen Kontaktformulars bauen, im eigenen Stack des Nutzers. Vier bis fünf kurze
+Schritte spitzen das Anliegen ein, Direktlinks mit Bezug passen unter jeden Beitrag,
+Double-Opt-in mit Stammleser-Cookie hält Spam draußen, und im Admin reicht ein Klick
+für eine ehrliche Rückmeldung.
+
+Statt vergänglichem Framework-Code liefert der Skill das Datenmodell, den Ablauf und
+acht feste Sicherheits- und Praxis-Regeln aus dem Echtbetrieb. Am Ende prüft das
+beiliegende Skript `pruefen.py` die gebaute Seite über echte HTTP-Anfragen auf
+Schutzheader, Cookie-Flags, Admin-Abschottung und Link-Vorschau. Grundstufe läuft lokal
+ohne Konto, braucht zum Prüfen nur `python3`.
+
 ## Warum auf Deutsch
 
 Die Beispiele, Suchbegriffe und Bewertungen in vergleichbaren Werkzeugen sind
